@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户行为分析模型评价系统</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="dashboard-shell">
+      <section class="dashboard" aria-label="用户行为分析模型评价系统">
+        <header class="topbar" id="homeHeader">
+          <div>
+            <div class="title-row">
+              <h1>用户行为分析模型评价系统</h1>
+              <span class="tag">产品</span>
+            </div>
+            <p>User Behavior Analysis Model Evaluation System</p>
+          </div>
+          <div class="brand-mark" aria-label="Li Auto">
+            <span></span><span></span>
+          </div>
+        </header>
+
+        <div id="homeView">
+          <nav class="scene-tabs" id="sceneTabs" aria-label="驾驶场景"></nav>
+
+          <div class="content-grid">
+            <aside class="panel audience-panel">
+              <div class="panel-title">场景用户分布</div>
+              <div class="audience-summary" id="audienceSummary"></div>
+              <svg class="sankey" id="sankeyChart" viewBox="0 0 420 360" role="img" aria-label="用户类型与交互形式桑基图"></svg>
+              <div class="interaction-labels" id="interactionLabels"></div>
+              <div class="path-stats" id="pathStats"></div>
+            </aside>
+
+            <section class="main-panel">
+              <div class="toolbar">
+                <button class="filter-button" type="button">
+                  <span>筛选</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 6h16l-6 7v4l-4 2v-6L4 6Z" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="main-grid">
+                <section class="sequence-panel">
+                  <div class="panel-title wide">高频预测路径TOP5</div>
+                  <div class="path-board" id="pathBoard"></div>
+                  <div class="selected-path">
+                    <div>
+                      <strong id="selectedPathName"></strong>
+                      <span>当前路径</span>
+                    </div>
+                    <div><strong id="selectedUsers"></strong><span>用户数</span></div>
+                    <div><strong id="selectedCoverage"></strong><span>覆盖率</span></div>
+                    <div><strong id="selectedFrequency"></strong><span>出现频次</span></div>
+                    <button type="button" id="openDetailButton">查看详情</button>
+                  </div>
+                  <table class="intent-table">
+                    <thead>
+                      <tr>
+                        <th>预测候选意图</th>
+                        <th>用户数量</th>
+                        <th>覆盖率</th>
+                        <th>预测概率</th>
+                      </tr>
+                    </thead>
+                    <tbody id="intentRows"></tbody>
+                  </table>
+                </section>
+
+                <aside class="metrics-panel">
+                  <section>
+                    <div class="panel-title">客观数据指标</div>
+                    <div class="metric-cards" id="objectiveCards"></div>
+                    <div class="progress-list" id="progressList"></div>
+                  </section>
+                  <section>
+                    <div class="panel-title">主观数据指标</div>
+                    <div class="subjective-card" id="subjectiveBars"></div>
+                  </section>
+                  <section class="score-card">
+                    <div>
+                      <strong>综合评分</strong>
+                      <span>Comprehensive Evaluation</span>
+                    </div>
+                    <b id="scoreValue"></b>
+                  </section>
+                </aside>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-view hidden" id="detailView" aria-label="路径埋点详情页">
+          <header class="detail-topbar">
+            <button class="detail-home" id="backHomeButton" type="button" aria-label="返回首页">
+              <span>⌂</span>
+              <strong>路径埋点详情页</strong>
+            </button>
+            <div class="brand-mark" aria-label="Li Auto"><span></span><span></span></div>
+          </header>
+
+          <div class="detail-current">
+            <div class="detail-sequence-label">当前路径</div>
+            <div class="detail-sequence" id="detailSequence"></div>
+            <div class="scene-pill">场景：<b id="detailSceneName"></b></div>
+          </div>
+
+          <section class="detail-event-panel">
+            <div class="panel-title detail-title">意图埋点序列</div>
+            <div class="detail-event-body">
+              <div class="intent-switcher" id="detailIntentButtons"></div>
+              <div class="detail-divider"></div>
+              <div class="event-paths" id="detailEventPaths"></div>
+            </div>
+          </section>
+
+          <div class="detail-bottom">
+            <section class="event-table-panel">
+              <div class="panel-title detail-title">当前路径全部埋点</div>
+              <div class="event-table-scroll">
+                <table class="event-table">
+                  <thead>
+                    <tr>
+                      <th>埋点行为</th>
+                      <th>入口路径</th>
+                      <th>所属意图</th>
+                      <th>意图关联系数</th>
+                      <th>用户数</th>
+                    </tr>
+                  </thead>
+                  <tbody id="detailEventRows"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="other-path-panel">
+              <div class="panel-title detail-title">其他高频路径</div>
+              <div class="other-path-list" id="detailOtherPaths"></div>
+            </section>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
