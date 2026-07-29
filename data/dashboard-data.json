@@ -1,0 +1,4918 @@
+{
+  "scenes": [
+    {
+      "id": "highway_long",
+      "name": "长时高速驾驶"
+    },
+    {
+      "id": "city_commute",
+      "name": "城市通勤"
+    },
+    {
+      "id": "school_area",
+      "name": "学校周边接送"
+    }
+  ],
+  "userInteractionFlows": [
+    {
+      "sceneId": "city_commute",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "语音交互",
+      "interactionCount": 72
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "触控交互",
+      "interactionCount": 44
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "按键交互",
+      "interactionCount": 24
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "混合交互",
+      "interactionCount": 112
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "语音交互",
+      "interactionCount": 56
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "触控交互",
+      "interactionCount": 38
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "按键交互",
+      "interactionCount": 11
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "混合交互",
+      "interactionCount": 58
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "语音交互",
+      "interactionCount": 32
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "触控交互",
+      "interactionCount": 17
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "按键交互",
+      "interactionCount": 5
+    },
+    {
+      "sceneId": "city_commute",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "混合交互",
+      "interactionCount": 31
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "语音交互",
+      "interactionCount": 73
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "触控交互",
+      "interactionCount": 27
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "按键交互",
+      "interactionCount": 54
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "混合交互",
+      "interactionCount": 98
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "语音交互",
+      "interactionCount": 56
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "触控交互",
+      "interactionCount": 38
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "按键交互",
+      "interactionCount": 11
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "混合交互",
+      "interactionCount": 58
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "语音交互",
+      "interactionCount": 27
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "触控交互",
+      "interactionCount": 5
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "按键交互",
+      "interactionCount": 20
+    },
+    {
+      "sceneId": "highway_long",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "混合交互",
+      "interactionCount": 33
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "语音交互",
+      "interactionCount": 64
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "触控交互",
+      "interactionCount": 28
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "按键交互",
+      "interactionCount": 50
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "家庭生活型",
+      "userTypeCount": 252,
+      "interactionType": "混合交互",
+      "interactionCount": 98
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "语音交互",
+      "interactionCount": 36
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "触控交互",
+      "interactionCount": 13
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "按键交互",
+      "interactionCount": 30
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "通勤效率型",
+      "userTypeCount": 163,
+      "interactionType": "混合交互",
+      "interactionCount": 53
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "语音交互",
+      "interactionCount": 25
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "触控交互",
+      "interactionCount": 5
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "按键交互",
+      "interactionCount": 23
+    },
+    {
+      "sceneId": "school_area",
+      "userType": "功能体验型",
+      "userTypeCount": 85,
+      "interactionType": "混合交互",
+      "interactionCount": 29
+    }
+  ],
+  "sequences": [
+    {
+      "id": "city_seq_001",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "type": "",
+      "observed": "导航出行 → 媒体内容播放",
+      "predicted": "座舱舒适性调整",
+      "full": "导航出行 → 驾驶与行车 → 媒体内容播放",
+      "users": 12345,
+      "coverage": 0.8,
+      "frequency": 1234567
+    },
+    {
+      "id": "city_seq_002",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "type": "",
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "predicted": "能耗规划",
+      "full": "导航出行 → 座舱舒适性调整 → 媒体内容播放 → 能耗规划",
+      "users": 10842,
+      "coverage": 0.68,
+      "frequency": 987654
+    },
+    {
+      "id": "city_seq_003",
+      "sceneId": "city_commute",
+      "rank": 3,
+      "type": "",
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "predicted": "驾驶与行车",
+      "full": "导航出行 → 座舱舒适性调整 → 媒体内容播放→ 驾驶与行车",
+      "users": 9765,
+      "coverage": 0.64,
+      "frequency": 876543
+    },
+    {
+      "id": "city_seq_004",
+      "sceneId": "city_commute",
+      "rank": 4,
+      "type": "",
+      "observed": "媒体内容播放 → 导航出行",
+      "predicted": "能耗规划",
+      "full": "媒体内容播放 → 导航出行→ 能耗规划",
+      "users": 11230,
+      "coverage": 0.76,
+      "frequency": 1132456
+    },
+    {
+      "id": "city_seq_005",
+      "sceneId": "city_commute",
+      "rank": 5,
+      "type": "",
+      "observed": "座舱舒适性调整驾驶与行车 →导航出行",
+      "predicted": "媒体内容播放",
+      "full": "座舱舒适性调整驾驶与行车 →导航出行 → 媒体内容播放",
+      "users": 9340,
+      "coverage": 0.63,
+      "frequency": 834210
+    },
+    {
+      "id": "highway_seq_001",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "type": "",
+      "observed": "能耗规划 → 导航出行",
+      "predicted": "驾驶与行车",
+      "full": "能耗规划 → 导航出行 → 驾驶与行车",
+      "users": 1234,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "highway_seq_002",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "type": "",
+      "observed": "能耗规划 → 导航出行",
+      "predicted": "座舱舒适性调整",
+      "full": "能耗规划 → 导航出行 → 座舱舒适性调整",
+      "users": 1235,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "highway_seq_003",
+      "sceneId": "highway_long",
+      "rank": 3,
+      "type": "",
+      "observed": "驾驶与行车 → 能耗规划",
+      "predicted": "导航出行",
+      "full": "驾驶与行车 → 能耗规划 → 导航出行",
+      "users": 1236,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "highway_seq_004",
+      "sceneId": "highway_long",
+      "rank": 4,
+      "type": "",
+      "observed": "驾驶与行车 → 座舱舒适性调整 → 导航出行",
+      "predicted": "媒体内容播放",
+      "full": "驾驶与行车 → 座舱舒适性调整 → 导航出行 → 媒体内容播放",
+      "users": 1237,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "highway_seq_005",
+      "sceneId": "highway_long",
+      "rank": 5,
+      "type": "",
+      "observed": "驾驶与行车 → 媒体内容播放",
+      "predicted": "导航出行",
+      "full": "驾驶与行车 → 媒体内容播放 → 导航出行",
+      "users": 1238,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "school_seq_001",
+      "sceneId": "school_area",
+      "rank": 1,
+      "type": "",
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "predicted": "驾驶与行车",
+      "full": "导航出行 → 座舱舒适性调整 → 媒体内容播放→ 驾驶与行车",
+      "users": 1239,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "school_seq_002",
+      "sceneId": "school_area",
+      "rank": 2,
+      "type": "",
+      "observed": "座舱舒适性调整 → 媒体内容播放 → 导航出行",
+      "predicted": "能耗规划",
+      "full": "座舱舒适性调整 → 媒体内容播放 → 导航出行 → 能耗规划",
+      "users": 1240,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "school_seq_003",
+      "sceneId": "school_area",
+      "rank": 3,
+      "type": "",
+      "observed": "座舱舒适性调整 → 媒体内容播放",
+      "predicted": "能耗规划",
+      "full": "座舱舒适性调整 → 媒体内容播放 → 能耗规划",
+      "users": 1241,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "school_seq_004",
+      "sceneId": "school_area",
+      "rank": 4,
+      "type": "",
+      "observed": "导航出行 → 媒体内容播放 ",
+      "predicted": "座舱舒适性调整",
+      "full": "导航出行 → 媒体内容播放 → 座舱舒适性调整",
+      "users": 1242,
+      "coverage": 0.1234,
+      "frequency": 123456
+    },
+    {
+      "id": "school_seq_005",
+      "sceneId": "school_area",
+      "rank": 5,
+      "type": "",
+      "observed": "媒体内容播放 → 座舱舒适性调整",
+      "predicted": "导航出行",
+      "full": "媒体内容播放 → 座舱舒适性调整 → 导航出行",
+      "users": 1243,
+      "coverage": 0.1234,
+      "frequency": 123456
+    }
+  ],
+  "steps": [
+    {
+      "id": "step_001",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "order": 1,
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_002",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "order": 2,
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_003",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "order": 3,
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "observed": false,
+      "predicted": true
+    },
+    {
+      "id": "step_004",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "order": 1,
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_005",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "order": 2,
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_006",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "order": 3,
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_007",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "order": 4,
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "observed": false,
+      "predicted": true
+    },
+    {
+      "id": "step_008",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "order": 1,
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_009",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "order": 2,
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_010",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "order": 3,
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_010",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "order": 4,
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "observed": false,
+      "predicted": true
+    },
+    {
+      "id": "step_011",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "order": 1,
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_012",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "order": 2,
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_013",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "order": 3,
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "observed": false,
+      "predicted": true
+    },
+    {
+      "id": "step_014",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "order": 1,
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_015",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "order": 2,
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "observed": true,
+      "predicted": false
+    },
+    {
+      "id": "step_016",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "order": 3,
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "observed": false,
+      "predicted": true
+    }
+  ],
+  "predictionCandidates": [
+    {
+      "id": "cand_001",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "observed": "导航出行 → 媒体内容播放",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 25,
+      "coverage": 0.05,
+      "probability": 0.352
+    },
+    {
+      "id": "cand_002",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "observed": "导航出行 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 21,
+      "coverage": 0.042,
+      "probability": 0.192
+    },
+    {
+      "id": "cand_003",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "rank": 3,
+      "observed": "导航出行 → 媒体内容播放",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 13,
+      "coverage": 0.026,
+      "probability": 0.149
+    },
+    {
+      "id": "cand_004",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 32,
+      "coverage": 0.064,
+      "probability": 0.735
+    },
+    {
+      "id": "cand_005",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.735
+    },
+    {
+      "id": "cand_006",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 25,
+      "coverage": 0.05,
+      "probability": 0.735
+    },
+    {
+      "id": "cand_007",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 10,
+      "coverage": 0.02,
+      "probability": 0.735
+    },
+    {
+      "id": "cand_008",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "observed": "媒体内容播放 → 导航出行",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 21,
+      "coverage": 0.042,
+      "probability": 0.735
+    },
+    {
+      "id": "cand_009",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "observed": "媒体内容播放 → 导航出行",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 13,
+      "coverage": 0.026,
+      "probability": 0.75
+    },
+    {
+      "id": "cand_010",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "rank": 3,
+      "observed": "媒体内容播放 → 导航出行",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 13,
+      "coverage": 0.026,
+      "probability": 0.72
+    },
+    {
+      "id": "cand_011",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "observed": "座舱舒适性调整 →导航出行",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.44
+    },
+    {
+      "id": "cand_012",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "observed": "座舱舒适性调整 →导航出行",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 11,
+      "coverage": 0.022,
+      "probability": 0.35
+    },
+    {
+      "id": "cand_013",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "rank": 3,
+      "observed": "座舱舒适性调整 →导航出行",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 23,
+      "coverage": 0.046,
+      "probability": 0.36
+    },
+    {
+      "id": "cand_014",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 34,
+      "coverage": 0.068,
+      "probability": 0.231
+    },
+    {
+      "id": "cand_015",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 23,
+      "coverage": 0.046,
+      "probability": 0.131
+    },
+    {
+      "id": "cand_016",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "rank": 3,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.121
+    },
+    {
+      "id": "cand_017",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 23,
+      "coverage": 0.046,
+      "probability": 0.131
+    },
+    {
+      "id": "cand_018",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 34,
+      "coverage": 0.068,
+      "probability": 0.231
+    },
+    {
+      "id": "cand_019",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "rank": 3,
+      "observed": "能耗规划 → 导航出行",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.121
+    },
+    {
+      "id": "cand_020",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "observed": "驾驶与行车 → 能耗规划",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "users": 10,
+      "coverage": 0.02,
+      "probability": 0.231
+    },
+    {
+      "id": "cand_021",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "observed": "驾驶与行车 → 能耗规划",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "users": 8,
+      "coverage": 0.016,
+      "probability": 0.131
+    },
+    {
+      "id": "cand_022",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "rank": 3,
+      "observed": "驾驶与行车 → 能耗规划",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 4,
+      "coverage": 0.008,
+      "probability": 0.121
+    },
+    {
+      "id": "cand_023",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "observed": "驾驶与行车 → 座舱舒适性调整 → 导航出行",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.051
+    },
+    {
+      "id": "cand_024",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "observed": "驾驶与行车 → 座舱舒适性调整 → 导航出行",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 5,
+      "coverage": 0.01,
+      "probability": 0.321
+    },
+    {
+      "id": "cand_025",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "rank": 1,
+      "observed": "驾驶与行车 → 媒体内容播放",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "users": 16,
+      "coverage": 0.032,
+      "probability": 0.123
+    },
+    {
+      "id": "cand_026",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "rank": 2,
+      "observed": "驾驶与行车 → 媒体内容播放",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.113
+    },
+    {
+      "id": "cand_027",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "rank": 3,
+      "observed": "驾驶与行车 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 10,
+      "coverage": 0.02,
+      "probability": 0.213
+    },
+    {
+      "id": "cand_028",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "rank": 1,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 10,
+      "coverage": 0.02,
+      "probability": 0.213
+    },
+    {
+      "id": "cand_029",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "rank": 2,
+      "observed": "导航出行 → 座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 6,
+      "coverage": 0.012,
+      "probability": 0.123
+    },
+    {
+      "id": "cand_030",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "rank": 1,
+      "observed": "座舱舒适性调整 → 媒体内容播放 → 导航出行",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.123
+    },
+    {
+      "id": "cand_031",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "rank": 2,
+      "observed": "座舱舒适性调整 → 媒体内容播放 → 导航出行",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 5,
+      "coverage": 0.01,
+      "probability": 0.007
+    },
+    {
+      "id": "cand_032",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "rank": 1,
+      "observed": "座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 11,
+      "coverage": 0.022,
+      "probability": 0.321
+    },
+    {
+      "id": "cand_033",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "rank": 2,
+      "observed": "座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "users": 13,
+      "coverage": 0.026,
+      "probability": 0.123
+    },
+    {
+      "id": "cand_034",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "rank": 3,
+      "observed": "座舱舒适性调整 → 媒体内容播放",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 8,
+      "coverage": 0.016,
+      "probability": 0.113
+    },
+    {
+      "id": "cand_035",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "rank": 1,
+      "observed": "导航出行 → 媒体内容播放 ",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.121
+    },
+    {
+      "id": "cand_036",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "rank": 2,
+      "observed": "导航出行 → 媒体内容播放 ",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 10,
+      "coverage": 0.02,
+      "probability": 0.051
+    },
+    {
+      "id": "cand_037",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "rank": 3,
+      "observed": "导航出行 → 媒体内容播放 ",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 23,
+      "coverage": 0.046,
+      "probability": 0.321
+    },
+    {
+      "id": "cand_038",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "rank": 1,
+      "observed": "媒体内容播放 → 座舱舒适性调整",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "users": 21,
+      "coverage": 0.042,
+      "probability": 0.123
+    },
+    {
+      "id": "cand_039",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "rank": 2,
+      "observed": "媒体内容播放 → 座舱舒适性调整",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "users": 15,
+      "coverage": 0.03,
+      "probability": 0.113
+    },
+    {
+      "id": "cand_040",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "rank": 3,
+      "observed": "媒体内容播放 → 座舱舒适性调整",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "users": 12,
+      "coverage": 0.024,
+      "probability": 0.212
+    }
+  ],
+  "evaluations": [
+    {
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "rank": 1,
+      "objective": {
+        "f1": 0.9,
+        "accuracy": 0.88,
+        "precision": 0.87,
+        "recall": 0.86
+      },
+      "progress": {
+        "patternStrength": 0.9,
+        "discrimination": 0.85,
+        "coverageIndex": 0.89,
+        "consistency": 0.89
+      },
+      "objectiveScore": 88.0,
+      "subjective": {
+        "accuracy": 8.0,
+        "completeness": 8.0,
+        "resource": 9.0,
+        "pleasure": 8.0,
+        "fluency": 9.0,
+        "naturalness": 8.0
+      },
+      "subjectiveScore": 83.33,
+      "comprehensiveScore": 87.066
+    },
+    {
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "rank": 2,
+      "objective": {
+        "f1": 0.86,
+        "accuracy": 0.84,
+        "precision": 0.85,
+        "recall": 0.82
+      },
+      "progress": {
+        "patternStrength": 0.87,
+        "discrimination": 0.81,
+        "coverageIndex": 0.84,
+        "consistency": 0.83
+      },
+      "objectiveScore": 84.0,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 8.0,
+        "resource": 8.0,
+        "pleasure": 7.0,
+        "fluency": 8.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 75.0,
+      "comprehensiveScore": 82.2
+    },
+    {
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "rank": 3,
+      "objective": {
+        "f1": 0.83,
+        "accuracy": 0.81,
+        "precision": 0.8,
+        "recall": 0.79
+      },
+      "progress": {
+        "patternStrength": 0.84,
+        "discrimination": 0.78,
+        "coverageIndex": 0.82,
+        "consistency": 0.8
+      },
+      "objectiveScore": 80.875,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 7.0,
+        "resource": 8.0,
+        "pleasure": 7.0,
+        "fluency": 7.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 71.67,
+      "comprehensiveScore": 79.034
+    },
+    {
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "rank": 4,
+      "objective": {
+        "f1": 0.79,
+        "accuracy": 0.77,
+        "precision": 0.78,
+        "recall": 0.75
+      },
+      "progress": {
+        "patternStrength": 0.8,
+        "discrimination": 0.74,
+        "coverageIndex": 0.77,
+        "consistency": 0.76
+      },
+      "objectiveScore": 77.0,
+      "subjective": {
+        "accuracy": 6.0,
+        "completeness": 7.0,
+        "resource": 7.0,
+        "pleasure": 6.0,
+        "fluency": 7.0,
+        "naturalness": 6.0
+      },
+      "subjectiveScore": 65.0,
+      "comprehensiveScore": 74.6
+    },
+    {
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "rank": 5,
+      "objective": {
+        "f1": 0.76,
+        "accuracy": 0.74,
+        "precision": 0.75,
+        "recall": 0.72
+      },
+      "progress": {
+        "patternStrength": 0.78,
+        "discrimination": 0.71,
+        "coverageIndex": 0.74,
+        "consistency": 0.73
+      },
+      "objectiveScore": 74.125,
+      "subjective": {
+        "accuracy": 6.0,
+        "completeness": 6.0,
+        "resource": 7.0,
+        "pleasure": 6.0,
+        "fluency": 7.0,
+        "naturalness": 6.0
+      },
+      "subjectiveScore": 63.33,
+      "comprehensiveScore": 71.966
+    },
+    {
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_drive",
+      "rank": 1,
+      "objective": {
+        "f1": 0.92,
+        "accuracy": 0.9,
+        "precision": 0.91,
+        "recall": 0.89
+      },
+      "progress": {
+        "patternStrength": 0.93,
+        "discrimination": 0.88,
+        "coverageIndex": 0.91,
+        "consistency": 0.9
+      },
+      "objectiveScore": 90.5,
+      "subjective": {
+        "accuracy": 9.0,
+        "completeness": 9.0,
+        "resource": 9.0,
+        "pleasure": 8.0,
+        "fluency": 9.0,
+        "naturalness": 9.0
+      },
+      "subjectiveScore": 88.33,
+      "comprehensiveScore": 90.066
+    },
+    {
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_drive",
+      "rank": 2,
+      "objective": {
+        "f1": 0.89,
+        "accuracy": 0.87,
+        "precision": 0.88,
+        "recall": 0.85
+      },
+      "progress": {
+        "patternStrength": 0.9,
+        "discrimination": 0.85,
+        "coverageIndex": 0.88,
+        "consistency": 0.87
+      },
+      "objectiveScore": 87.375,
+      "subjective": {
+        "accuracy": 8.0,
+        "completeness": 9.0,
+        "resource": 8.0,
+        "pleasure": 8.0,
+        "fluency": 8.0,
+        "naturalness": 8.0
+      },
+      "subjectiveScore": 81.67,
+      "comprehensiveScore": 86.234
+    },
+    {
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_drive",
+      "rank": 3,
+      "objective": {
+        "f1": 0.85,
+        "accuracy": 0.83,
+        "precision": 0.84,
+        "recall": 0.81
+      },
+      "progress": {
+        "patternStrength": 0.87,
+        "discrimination": 0.82,
+        "coverageIndex": 0.85,
+        "consistency": 0.84
+      },
+      "objectiveScore": 83.875,
+      "subjective": {
+        "accuracy": 8.0,
+        "completeness": 8.0,
+        "resource": 8.0,
+        "pleasure": 7.0,
+        "fluency": 8.0,
+        "naturalness": 8.0
+      },
+      "subjectiveScore": 78.33,
+      "comprehensiveScore": 82.766
+    },
+    {
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_drive",
+      "rank": 4,
+      "objective": {
+        "f1": 0.81,
+        "accuracy": 0.79,
+        "precision": 0.8,
+        "recall": 0.77
+      },
+      "progress": {
+        "patternStrength": 0.83,
+        "discrimination": 0.78,
+        "coverageIndex": 0.81,
+        "consistency": 0.8
+      },
+      "objectiveScore": 79.875,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 8.0,
+        "resource": 7.0,
+        "pleasure": 7.0,
+        "fluency": 7.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 71.67,
+      "comprehensiveScore": 78.234
+    },
+    {
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_drive",
+      "rank": 5,
+      "objective": {
+        "f1": 0.77,
+        "accuracy": 0.75,
+        "precision": 0.76,
+        "recall": 0.73
+      },
+      "progress": {
+        "patternStrength": 0.79,
+        "discrimination": 0.74,
+        "coverageIndex": 0.77,
+        "consistency": 0.76
+      },
+      "objectiveScore": 75.875,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 7.0,
+        "resource": 7.0,
+        "pleasure": 6.0,
+        "fluency": 7.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 68.33,
+      "comprehensiveScore": 74.366
+    },
+    {
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "rank": 1,
+      "objective": {
+        "f1": 0.88,
+        "accuracy": 0.86,
+        "precision": 0.87,
+        "recall": 0.84
+      },
+      "progress": {
+        "patternStrength": 0.89,
+        "discrimination": 0.84,
+        "coverageIndex": 0.88,
+        "consistency": 0.87
+      },
+      "objectiveScore": 86.625,
+      "subjective": {
+        "accuracy": 8.0,
+        "completeness": 9.0,
+        "resource": 8.0,
+        "pleasure": 8.0,
+        "fluency": 8.0,
+        "naturalness": 9.0
+      },
+      "subjectiveScore": 83.33,
+      "comprehensiveScore": 85.966
+    },
+    {
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "rank": 2,
+      "objective": {
+        "f1": 0.84,
+        "accuracy": 0.82,
+        "precision": 0.83,
+        "recall": 0.8
+      },
+      "progress": {
+        "patternStrength": 0.85,
+        "discrimination": 0.8,
+        "coverageIndex": 0.84,
+        "consistency": 0.83
+      },
+      "objectiveScore": 82.625,
+      "subjective": {
+        "accuracy": 8.0,
+        "completeness": 8.0,
+        "resource": 8.0,
+        "pleasure": 7.0,
+        "fluency": 8.0,
+        "naturalness": 8.0
+      },
+      "subjectiveScore": 78.33,
+      "comprehensiveScore": 81.766
+    },
+    {
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "rank": 3,
+      "objective": {
+        "f1": 0.8,
+        "accuracy": 0.78,
+        "precision": 0.79,
+        "recall": 0.76
+      },
+      "progress": {
+        "patternStrength": 0.81,
+        "discrimination": 0.76,
+        "coverageIndex": 0.8,
+        "consistency": 0.79
+      },
+      "objectiveScore": 78.625,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 8.0,
+        "resource": 7.0,
+        "pleasure": 7.0,
+        "fluency": 7.0,
+        "naturalness": 8.0
+      },
+      "subjectiveScore": 73.33,
+      "comprehensiveScore": 77.566
+    },
+    {
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "rank": 4,
+      "objective": {
+        "f1": 0.76,
+        "accuracy": 0.74,
+        "precision": 0.75,
+        "recall": 0.72
+      },
+      "progress": {
+        "patternStrength": 0.77,
+        "discrimination": 0.72,
+        "coverageIndex": 0.76,
+        "consistency": 0.75
+      },
+      "objectiveScore": 74.625,
+      "subjective": {
+        "accuracy": 7.0,
+        "completeness": 7.0,
+        "resource": 7.0,
+        "pleasure": 6.0,
+        "fluency": 7.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 68.33,
+      "comprehensiveScore": 73.366
+    },
+    {
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "rank": 5,
+      "objective": {
+        "f1": 0.72,
+        "accuracy": 0.7,
+        "precision": 0.71,
+        "recall": 0.68
+      },
+      "progress": {
+        "patternStrength": 0.73,
+        "discrimination": 0.68,
+        "coverageIndex": 0.72,
+        "consistency": 0.71
+      },
+      "objectiveScore": 70.625,
+      "subjective": {
+        "accuracy": 6.0,
+        "completeness": 7.0,
+        "resource": 6.0,
+        "pleasure": 6.0,
+        "fluency": 6.0,
+        "naturalness": 7.0
+      },
+      "subjectiveScore": 63.33,
+      "comprehensiveScore": 69.166
+    }
+  ],
+  "eventTemplates": [
+    {
+      "id": "tpl_001",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "NavigationMenuMap",
+      "eventName": "打开导航地图菜单",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_002",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "SearchInput_focus",
+      "eventName": "聚焦搜索输入框",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_003",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 3,
+      "eventKey": "SearchInput_input",
+      "eventName": "输入目的地文本",
+      "entryType": "系统"
+    },
+    {
+      "id": "tpl_004",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 4,
+      "eventKey": "SearchSuggestionItem0",
+      "eventName": "点击搜索建议",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_005",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 5,
+      "eventKey": "RecommendRouteItem0",
+      "eventName": "点击推荐路线",
+      "entryType": "系统"
+    },
+    {
+      "id": "tpl_006",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 6,
+      "eventKey": "StartNavigation",
+      "eventName": "开始导航",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_007",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "voice_path",
+      "pathGroupName": "语音入口",
+      "stepOrder": 1,
+      "eventKey": "VoiceWakeup",
+      "eventName": "唤醒语音助手",
+      "entryType": "语音"
+    },
+    {
+      "id": "tpl_008",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "voice_path",
+      "pathGroupName": "语音入口",
+      "stepOrder": 2,
+      "eventKey": "VoiceCommandNavigation",
+      "eventName": "语音发起导航",
+      "entryType": "语音"
+    },
+    {
+      "id": "tpl_009",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "pathGroupId": "voice_path",
+      "pathGroupName": "语音入口",
+      "stepOrder": 3,
+      "eventKey": "StartNavigation",
+      "eventName": "开始导航",
+      "entryType": "语音"
+    },
+    {
+      "id": "tpl_010",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "passengerAcUp",
+      "eventName": "副驾温度调高",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_011",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "passengerAcDown",
+      "eventName": "副驾温度调低",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_012",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "glassBlow",
+      "eventName": "前挡风玻璃除雾",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_013",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "mainAcUp",
+      "eventName": "主驾温度调高",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_014",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "mainAcDown",
+      "eventName": "主驾温度调低",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_015",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "NavagationMenuMusic",
+      "eventName": "导航中打开音乐",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_016",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "MusicStoreItem",
+      "eventName": "进入音乐内容项",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_017",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "PlayMusic",
+      "eventName": "播放音乐",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_018",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "PauseMusic",
+      "eventName": "暂停音乐",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_019",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "MusicStoreRandomPlayItem",
+      "eventName": "随机播放音乐内容",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_020",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "MusicStoreTabItem",
+      "eventName": "切换音乐分类标签",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_021",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "SuspensionComfort",
+      "eventName": "切换舒适悬架模式",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_022",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "SteeringMode",
+      "eventName": "切换转向模式",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_023",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "EnergyRecovery",
+      "eventName": "调节能量回收强度",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_024",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "SettingMenuItemlight",
+      "eventName": "打开灯光设置",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_025",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "LightControl",
+      "eventName": "调节灯光开关",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_026",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 3,
+      "eventKey": "LightSlider",
+      "eventName": "调节灯光亮度",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_027",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "SettingMenuItemsound",
+      "eventName": "打开声音设置",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_028",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 2,
+      "eventKey": "SoundSlider",
+      "eventName": "调节音量 / 声音参数",
+      "entryType": "触控"
+    },
+    {
+      "id": "tpl_029",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "pathGroupId": "touch_path",
+      "pathGroupName": "触控输入路径",
+      "stepOrder": 1,
+      "eventKey": "SettingMenuItembluetooth",
+      "eventName": "打开蓝牙设置",
+      "entryType": "触控"
+    }
+  ],
+  "eventMetrics": [
+    {
+      "id": "metric_001",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 1.756,
+      "users": 1234
+    },
+    {
+      "id": "metric_002",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 1.234,
+      "users": 123456
+    },
+    {
+      "id": "metric_003",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 1.234,
+      "users": 123456
+    },
+    {
+      "id": "metric_004",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 1.234,
+      "users": 123456
+    },
+    {
+      "id": "metric_005",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 1.234,
+      "users": 123456
+    },
+    {
+      "id": "metric_006",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.898,
+      "users": 567
+    },
+    {
+      "id": "metric_007",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.898,
+      "users": 567
+    },
+    {
+      "id": "metric_008",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 1.937,
+      "users": 123
+    },
+    {
+      "id": "metric_009",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 1.203,
+      "users": 234
+    },
+    {
+      "id": "metric_010",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 2.07,
+      "users": 345
+    },
+    {
+      "id": "metric_011",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.604,
+      "users": 546
+    },
+    {
+      "id": "metric_012",
+      "sequenceId": "city_seq_001",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.52,
+      "users": 321
+    },
+    {
+      "id": "metric_013",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.456,
+      "users": 234
+    },
+    {
+      "id": "metric_014",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.224,
+      "users": 456
+    },
+    {
+      "id": "metric_015",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 1.234,
+      "users": 532
+    },
+    {
+      "id": "metric_016",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 1.068,
+      "users": 533
+    },
+    {
+      "id": "metric_017",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.385,
+      "users": 534
+    },
+    {
+      "id": "metric_018",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.898,
+      "users": 535
+    },
+    {
+      "id": "metric_019",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 1.029,
+      "users": 536
+    },
+    {
+      "id": "metric_020",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.876,
+      "users": 537
+    },
+    {
+      "id": "metric_021",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 2.07,
+      "users": 538
+    },
+    {
+      "id": "metric_022",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.604,
+      "users": 539
+    },
+    {
+      "id": "metric_023",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.25,
+      "users": 540
+    },
+    {
+      "id": "metric_024",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.52,
+      "users": 541
+    },
+    {
+      "id": "metric_025",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.324,
+      "users": 542
+    },
+    {
+      "id": "metric_026",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.171,
+      "users": 543
+    },
+    {
+      "id": "metric_027",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 1.203,
+      "users": 544
+    },
+    {
+      "id": "metric_028",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.391,
+      "users": 545
+    },
+    {
+      "id": "metric_029",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.515,
+      "users": 546
+    },
+    {
+      "id": "metric_030",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.409,
+      "users": 547
+    },
+    {
+      "id": "metric_031",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.608,
+      "users": 548
+    },
+    {
+      "id": "metric_032",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.409,
+      "users": 549
+    },
+    {
+      "id": "metric_033",
+      "sequenceId": "city_seq_002",
+      "sceneId": "city_commute",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.635,
+      "users": 550
+    },
+    {
+      "id": "metric_034",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 1.756,
+      "users": 1344
+    },
+    {
+      "id": "metric_035",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 1.234,
+      "users": 2233
+    },
+    {
+      "id": "metric_036",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 1.234,
+      "users": 2331
+    },
+    {
+      "id": "metric_037",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 1.234,
+      "users": 1323
+    },
+    {
+      "id": "metric_038",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 1.234,
+      "users": 1324
+    },
+    {
+      "id": "metric_039",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.898,
+      "users": 1325
+    },
+    {
+      "id": "metric_040",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.898,
+      "users": 1326
+    },
+    {
+      "id": "metric_041",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 1.068,
+      "users": 1327
+    },
+    {
+      "id": "metric_042",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.385,
+      "users": 1328
+    },
+    {
+      "id": "metric_043",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.898,
+      "users": 1329
+    },
+    {
+      "id": "metric_044",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 1.029,
+      "users": 1330
+    },
+    {
+      "id": "metric_045",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.876,
+      "users": 1331
+    },
+    {
+      "id": "metric_046",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 2.07,
+      "users": 1332
+    },
+    {
+      "id": "metric_047",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.604,
+      "users": 1333
+    },
+    {
+      "id": "metric_048",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.25,
+      "users": 1334
+    },
+    {
+      "id": "metric_049",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.52,
+      "users": 1335
+    },
+    {
+      "id": "metric_050",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.324,
+      "users": 1336
+    },
+    {
+      "id": "metric_051",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.171,
+      "users": 1337
+    },
+    {
+      "id": "metric_052",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 1.937,
+      "users": 1338
+    },
+    {
+      "id": "metric_053",
+      "sequenceId": "city_seq_003",
+      "sceneId": "city_commute",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 1.204,
+      "users": 1339
+    },
+    {
+      "id": "metric_054",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 1.756,
+      "users": 1223
+    },
+    {
+      "id": "metric_055",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 1.234,
+      "users": 134
+    },
+    {
+      "id": "metric_056",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 1.234,
+      "users": 0
+    },
+    {
+      "id": "metric_057",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 1.234,
+      "users": 123
+    },
+    {
+      "id": "metric_058",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 1.234,
+      "users": 1234
+    },
+    {
+      "id": "metric_059",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.898,
+      "users": 2213
+    },
+    {
+      "id": "metric_060",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.898,
+      "users": 2233
+    },
+    {
+      "id": "metric_061",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 2.07,
+      "users": 333
+    },
+    {
+      "id": "metric_062",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.604,
+      "users": 2123
+    },
+    {
+      "id": "metric_063",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.25,
+      "users": 233
+    },
+    {
+      "id": "metric_064",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.52,
+      "users": 234
+    },
+    {
+      "id": "metric_065",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.324,
+      "users": 235
+    },
+    {
+      "id": "metric_066",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.171,
+      "users": 236
+    },
+    {
+      "id": "metric_067",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 1.068,
+      "users": 237
+    },
+    {
+      "id": "metric_068",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.385,
+      "users": 238
+    },
+    {
+      "id": "metric_069",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.898,
+      "users": 239
+    },
+    {
+      "id": "metric_070",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 1.029,
+      "users": 240
+    },
+    {
+      "id": "metric_071",
+      "sequenceId": "city_seq_004",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.876,
+      "users": 241
+    },
+    {
+      "id": "metric_072",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 1.756,
+      "users": 12321
+    },
+    {
+      "id": "metric_073",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 1.234,
+      "users": 2312
+    },
+    {
+      "id": "metric_074",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 1.234,
+      "users": 231
+    },
+    {
+      "id": "metric_075",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 1.234,
+      "users": 23212
+    },
+    {
+      "id": "metric_076",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 1.234,
+      "users": 12223
+    },
+    {
+      "id": "metric_077",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.898,
+      "users": 212
+    },
+    {
+      "id": "metric_078",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.898,
+      "users": 2323
+    },
+    {
+      "id": "metric_079",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 1.068,
+      "users": 1212
+    },
+    {
+      "id": "metric_080",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.385,
+      "users": 1212
+    },
+    {
+      "id": "metric_081",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.898,
+      "users": 31331
+    },
+    {
+      "id": "metric_082",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 1.029,
+      "users": 33
+    },
+    {
+      "id": "metric_083",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.876,
+      "users": 121
+    },
+    {
+      "id": "metric_084",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 2.07,
+      "users": 122
+    },
+    {
+      "id": "metric_085",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.604,
+      "users": 123
+    },
+    {
+      "id": "metric_086",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.25,
+      "users": 124
+    },
+    {
+      "id": "metric_087",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.52,
+      "users": 125
+    },
+    {
+      "id": "metric_088",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.324,
+      "users": 126
+    },
+    {
+      "id": "metric_089",
+      "sequenceId": "city_seq_005",
+      "sceneId": "city_commute",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.171,
+      "users": 127
+    },
+    {
+      "id": "metric_090",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_091",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_092",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_093",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_094",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_095",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_096",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_097",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_098",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_099",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_100",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_101",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_102",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_103",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_104",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_105",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_106",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_107",
+      "sequenceId": "highway_seq_001",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_108",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_109",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_110",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_111",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_112",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_113",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_114",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_115",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_116",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_117",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_118",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_119",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_120",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_121",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_122",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_123",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_124",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_125",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_126",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_127",
+      "sequenceId": "highway_seq_002",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_128",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_129",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_130",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_131",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_132",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_133",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_134",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_135",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_136",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_137",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_138",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_139",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_140",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_141",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_142",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_143",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_144",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_145",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_146",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_147",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_148",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_149",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_150",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_151",
+      "sequenceId": "highway_seq_003",
+      "sceneId": "highway_long",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_152",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_153",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_154",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_155",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_156",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_157",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_158",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_159",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_160",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_161",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_162",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_163",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_164",
+      "sequenceId": "highway_seq_004",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_165",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_166",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_167",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_168",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_169",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_170",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_171",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_172",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_173",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_174",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_175",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_176",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_177",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_178",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_179",
+      "sequenceId": "highway_seq_005",
+      "sceneId": "highway_long",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_180",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_181",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_182",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_183",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_184",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_185",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_186",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_187",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_188",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_189",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_190",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_191",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_192",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SuspensionComfort",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_193",
+      "sequenceId": "school_seq_001",
+      "sceneId": "school_area",
+      "intentId": "intent_drive",
+      "pathGroupId": "touch_path",
+      "eventKey": "SteeringMode",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_194",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_195",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_196",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_197",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_198",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_199",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_200",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_201",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_202",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_203",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_204",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_205",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_206",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_207",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_208",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_209",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_210",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_211",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_212",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_213",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_214",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_215",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_216",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_217",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_218",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_219",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_220",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_221",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_222",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_223",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_224",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_225",
+      "sequenceId": "school_seq_002",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_226",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_227",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_228",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_229",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_230",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_231",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_232",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_233",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_234",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_235",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_236",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_237",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "EnergyRecovery",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_238",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemlight",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_239",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_240",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_241",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_242",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_243",
+      "sequenceId": "school_seq_003",
+      "sceneId": "school_area",
+      "intentId": "intent_energy",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_244",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_245",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_246",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_247",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_248",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_249",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_250",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_251",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_252",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_253",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_254",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_255",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_256",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_257",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_258",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_259",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_260",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_261",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_262",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_263",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_264",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_265",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_266",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_267",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_268",
+      "sequenceId": "school_seq_004",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_269",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavagationMenuMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_270",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_271",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PlayMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_272",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "PauseMusic",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_273",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreRandomPlayItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_274",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_media",
+      "pathGroupId": "touch_path",
+      "eventKey": "MusicStoreTabItem",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_275",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_276",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "passengerAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_277",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "glassBlow",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_278",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcUp",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_279",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_comfort",
+      "pathGroupId": "touch_path",
+      "eventKey": "mainAcDown",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_280",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightControl",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_281",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "LightSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_282",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItemsound",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_283",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SoundSlider",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_284",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SettingMenuItembluetooth",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_285",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "NavigationMenuMap",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_286",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_focus",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_287",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchInput_input",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_288",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "SearchSuggestionItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_289",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "RecommendRouteItem0",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_290",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "touch_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_291",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceWakeup",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_292",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "VoiceCommandNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    },
+    {
+      "id": "metric_293",
+      "sequenceId": "school_seq_005",
+      "sceneId": "school_area",
+      "intentId": "intent_nav",
+      "pathGroupId": "voice_path",
+      "eventKey": "StartNavigation",
+      "relationScore": 0.1234,
+      "users": 1234
+    }
+  ],
+  "sceneIntentStats": [
+    {
+      "id": "sis_001",
+      "sceneId": "city_commute",
+      "sceneName": "城市通勤",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "segmentCount": 123456,
+      "segmentRatio": 0.25
+    },
+    {
+      "id": "sis_002",
+      "sceneId": "city_commute",
+      "sceneName": "城市通勤",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "segmentCount": 98532,
+      "segmentRatio": 0.2
+    },
+    {
+      "id": "sis_003",
+      "sceneId": "city_commute",
+      "sceneName": "城市通勤",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "segmentCount": 87654,
+      "segmentRatio": 0.18
+    },
+    {
+      "id": "sis_004",
+      "sceneId": "city_commute",
+      "sceneName": "城市通勤",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "segmentCount": 76543,
+      "segmentRatio": 0.16
+    },
+    {
+      "id": "sis_005",
+      "sceneId": "city_commute",
+      "sceneName": "城市通勤",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "segmentCount": 65432,
+      "segmentRatio": 0.13
+    },
+    {
+      "id": "sis_06",
+      "sceneId": "highway_long",
+      "sceneName": "长时高速驾驶",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "segmentCount": 54321,
+      "segmentRatio": 0.11
+    },
+    {
+      "id": "sis_007",
+      "sceneId": "highway_long",
+      "sceneName": "长时高速驾驶",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "segmentCount": 145678,
+      "segmentRatio": 0.3
+    },
+    {
+      "id": "sis_008",
+      "sceneId": "highway_long",
+      "sceneName": "长时高速驾驶",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "segmentCount": 118765,
+      "segmentRatio": 0.24
+    },
+    {
+      "id": "sis_009",
+      "sceneId": "highway_long",
+      "sceneName": "长时高速驾驶",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "segmentCount": 98765,
+      "segmentRatio": 0.2
+    },
+    {
+      "id": "sis_0010",
+      "sceneId": "highway_long",
+      "sceneName": "长时高速驾驶",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "segmentCount": 76543,
+      "segmentRatio": 0.16
+    },
+    {
+      "id": "sis_011",
+      "sceneId": "school_area",
+      "sceneName": "学校周边驾驶",
+      "intentId": "intent_nav",
+      "intentName": "导航出行",
+      "segmentCount": 112345,
+      "segmentRatio": 0.28
+    },
+    {
+      "id": "sis_012",
+      "sceneId": "school_area",
+      "sceneName": "学校周边驾驶",
+      "intentId": "intent_drive",
+      "intentName": "驾驶与行车",
+      "segmentCount": 103456,
+      "segmentRatio": 0.26
+    },
+    {
+      "id": "sis_013",
+      "sceneId": "school_area",
+      "sceneName": "学校周边驾驶",
+      "intentId": "intent_comfort",
+      "intentName": "座舱舒适性调整",
+      "segmentCount": 87654,
+      "segmentRatio": 0.22
+    },
+    {
+      "id": "sis_014",
+      "sceneId": "school_area",
+      "sceneName": "学校周边驾驶",
+      "intentId": "intent_media",
+      "intentName": "媒体内容播放",
+      "segmentCount": 65432,
+      "segmentRatio": 0.16
+    },
+    {
+      "id": "sis_015",
+      "sceneId": "school_area",
+      "sceneName": "学校周边驾驶",
+      "intentId": "intent_energy",
+      "intentName": "能耗规划",
+      "segmentCount": 43210,
+      "segmentRatio": 0.11
+    }
+  ]
+}

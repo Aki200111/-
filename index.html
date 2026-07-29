@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户行为分析模型评价系统</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="dashboard-shell">
+      <section class="landing-page" id="landingView" aria-label="用户行为分析模型评价系统入口页">
+        <header class="landing-topbar">
+          <div>
+            <h1>用户行为分析模型评价系统</h1>
+            <p>User Behavior Analysis Model Evaluation System</p>
+          </div>
+          <button class="brand-mark landing-brand" type="button" aria-label="返回入口首页">
+            <img src="./01b87d68-288e-48c3-9a2e-4414c2828584%201.svg" alt="Li Auto" />
+          </button>
+        </header>
+
+        <section class="landing-total" aria-label="数据总量">
+          <p>数据总量</p>
+          <div><strong id="landingTotalRows">123456</strong><span>条</span></div>
+          <div><strong id="landingTotalSize">1234</strong><span>GB</span></div>
+        </section>
+
+        <section class="landing-stats" aria-label="系统统计">
+          <div>
+            <p>语义数量</p>
+            <strong id="landingSemanticCount">1234</strong>
+          </div>
+          <div>
+            <p>模式数量</p>
+            <strong id="landingPatternCount">5688</strong>
+          </div>
+          <div>
+            <p>场景数量</p>
+            <strong id="landingSceneCount">3</strong>
+          </div>
+          <div>
+            <p>用户数量</p>
+            <strong id="landingUserCount">3456</strong>
+          </div>
+        </section>
+
+        <div class="landing-actions">
+          <button class="landing-button" id="enterProductButton" type="button">产品入口</button>
+          <button class="landing-button" id="enterTestButton" type="button">测试入口</button>
+        </div>
+      </section>
+
+      <section class="dashboard hidden" id="productDashboard" aria-label="用户行为分析模型评价系统">
+        <header class="topbar" id="homeHeader">
+          <div>
+            <div class="title-row">
+              <h1>用户行为分析模型评价系统</h1>
+              <span class="tag">产品</span>
+            </div>
+            <p>User Behavior Analysis Model Evaluation System</p>
+          </div>
+          <button class="brand-mark" type="button" aria-label="返回入口首页">
+            <img src="./01b87d68-288e-48c3-9a2e-4414c2828584%201.svg" alt="Li Auto" />
+          </button>
+        </header>
+
+        <div id="homeView">
+          <nav class="scene-tabs" id="sceneTabs" aria-label="驾驶场景"></nav>
+
+          <div class="content-grid">
+            <aside class="panel audience-panel">
+              <div class="panel-title">场景用户分布</div>
+              <div class="audience-summary" id="audienceSummary"></div>
+              <svg class="sankey" id="sankeyChart" viewBox="0 0 420 360" role="img" aria-label="用户类型与交互形式桑基图"></svg>
+              <div class="interaction-labels" id="interactionLabels"></div>
+              <div class="path-stats" id="pathStats"></div>
+            </aside>
+
+            <section class="main-panel">
+              <div class="toolbar">
+                <button class="filter-button" type="button">
+                  <span>筛选</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 6h16l-6 7v4l-4 2v-6L4 6Z" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="main-grid">
+                <section class="sequence-panel">
+                  <div class="panel-title wide">高频预测路径TOP5</div>
+                  <div class="path-board" id="pathBoard"></div>
+                  <div class="selected-path">
+                    <div>
+                      <strong id="selectedPathName"></strong>
+                      <span>当前路径</span>
+                    </div>
+                    <div><strong id="selectedUsers"></strong><span>用户数</span></div>
+                    <div><strong id="selectedCoverage"></strong><span>覆盖率</span></div>
+                    <div><strong id="selectedFrequency"></strong><span>出现频次</span></div>
+                    <button type="button" id="openDetailButton">查看详情</button>
+                  </div>
+                  <table class="intent-table">
+                    <thead>
+                      <tr>
+                        <th>预测候选意图</th>
+                        <th>用户数量</th>
+                        <th>覆盖率</th>
+                        <th>预测概率</th>
+                      </tr>
+                    </thead>
+                    <tbody id="intentRows"></tbody>
+                  </table>
+                </section>
+
+                <aside class="metrics-panel">
+                  <section>
+                    <div class="panel-title">客观数据指标</div>
+                    <div class="metric-cards" id="objectiveCards"></div>
+                    <div class="progress-list" id="progressList"></div>
+                  </section>
+                  <section>
+                    <div class="panel-title">主观数据指标</div>
+                    <div class="subjective-card" id="subjectiveBars"></div>
+                  </section>
+                  <section class="score-card">
+                    <div>
+                      <strong>综合评分</strong>
+                      <span>Comprehensive Evaluation</span>
+                    </div>
+                    <b id="scoreValue"></b>
+                  </section>
+                </aside>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <section class="detail-view hidden" id="detailView" aria-label="路径埋点详情页">
+          <header class="detail-topbar">
+            <button class="detail-home" id="backHomeButton" type="button" aria-label="返回首页">
+              <span>⌂</span>
+              <strong>路径埋点详情页</strong>
+            </button>
+            <button class="brand-mark" type="button" aria-label="返回入口首页">
+              <img src="./01b87d68-288e-48c3-9a2e-4414c2828584%201.svg" alt="Li Auto" />
+            </button>
+          </header>
+
+          <div class="detail-current">
+            <div class="detail-sequence-label">当前路径</div>
+            <div class="detail-sequence" id="detailSequence"></div>
+            <div class="scene-pill">场景：<b id="detailSceneName"></b></div>
+          </div>
+
+          <section class="detail-event-panel">
+            <div class="panel-title detail-title">意图埋点序列</div>
+            <div class="detail-event-body">
+              <div class="intent-switcher" id="detailIntentButtons"></div>
+              <div class="detail-divider"></div>
+              <div class="event-paths" id="detailEventPaths"></div>
+            </div>
+          </section>
+
+          <div class="detail-bottom">
+            <section class="event-table-panel">
+              <div class="panel-title detail-title">当前路径全部埋点</div>
+              <div class="event-table-scroll">
+                <table class="event-table">
+                  <thead>
+                    <tr>
+                      <th>埋点行为</th>
+                      <th>入口路径</th>
+                      <th>所属意图</th>
+                      <th>意图关联系数</th>
+                      <th>用户数</th>
+                    </tr>
+                  </thead>
+                  <tbody id="detailEventRows"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="other-path-panel">
+              <div class="panel-title detail-title">其他高频路径</div>
+              <div class="other-path-list" id="detailOtherPaths"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="test-view hidden" id="testView" aria-label="测试入口">
+          <header class="topbar test-topbar">
+            <div>
+              <div class="title-row">
+                <h1>用户行为分析模型评价系统</h1>
+                <span class="tag">测试</span>
+              </div>
+              <p>User Behavior Analysis Model Evaluation System</p>
+            </div>
+            <button class="brand-mark" type="button" aria-label="返回入口首页">
+              <img src="./01b87d68-288e-48c3-9a2e-4414c2828584%201.svg" alt="Li Auto" />
+            </button>
+          </header>
+
+          <nav class="scene-tabs test-scene-tabs" id="testSceneTabs" aria-label="测试场景"></nav>
+
+          <div class="test-layout">
+            <aside class="test-info-panel">
+              <div class="panel-title">序列信息</div>
+              <div class="test-info-list">
+                <div><span>场景用户数量</span><strong id="testSceneUsers"></strong></div>
+                <div class="test-modal-row">
+                  <span>常用模态倾向</span>
+                  <strong id="testModalTop"></strong>
+                </div>
+                <div><span>场景片段数量</span><strong id="testSegmentTotal"></strong></div>
+              </div>
+              <div class="test-intent-stat-table">
+                <header><span>意图分类</span><span>片段数量</span></header>
+                <div id="testIntentStats"></div>
+              </div>
+            </aside>
+
+            <main class="test-main">
+              <div class="toolbar">
+                <button class="filter-button" type="button">
+                  <span>筛选</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 6h16l-6 7v4l-4 2v-6L4 6Z" />
+                  </svg>
+                </button>
+              </div>
+
+              <section class="test-top-paths">
+                <div class="panel-title wide">高频预测路径 TOP5</div>
+                <div class="test-path-list" id="testPathList"></div>
+              </section>
+
+              <section class="test-event-table-panel">
+                <table class="test-event-table">
+                  <thead>
+                    <tr>
+                      <th>埋点行为</th>
+                      <th>入口路径</th>
+                      <th>所属意图</th>
+                      <th>意图关联系数</th>
+                      <th>用户数量</th>
+                      <th>覆盖率</th>
+                    </tr>
+                  </thead>
+                </table>
+                <div class="test-event-table-scroll">
+                  <table class="test-event-table">
+                    <tbody id="testEventRows"></tbody>
+                  </table>
+                </div>
+              </section>
+            </main>
+
+            <aside class="test-metrics">
+              <section>
+                <div class="panel-title">客观数据指标</div>
+                <div class="metric-cards" id="testObjectiveCards"></div>
+                <div class="progress-list" id="testProgressList"></div>
+              </section>
+              <section>
+                <div class="panel-title">主观数据指标</div>
+                <div class="subjective-card" id="testSubjectiveBars"></div>
+              </section>
+              <section class="score-card">
+                <div>
+                  <strong>综合评分</strong>
+                  <span>Comprehensive Evaluation</span>
+                </div>
+                <b id="testScoreValue"></b>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
